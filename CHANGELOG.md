@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-12)
+## Unreleased (2026-12-16)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`22e4037`](https://github.com/stdlib-js/stdlib/commit/22e4037ce859d4e8f9e8cbc3e86eb7e10ece524e) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/mgf` [(#17527)](https://github.com/stdlib-js/stdlib/pull/17527) _(by Razeen Shaheed)_
 -   [`ffef941`](https://github.com/stdlib-js/stdlib/commit/ffef941902c2d3fa1287248f5eea617532719b44) - **test:** migrate `stats/base/dists/uniform/mgf` to ULP-based assertions [(#15174)](https://github.com/stdlib-js/stdlib/pull/15174) _(by Aryan kumar)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
 
@@ -25,11 +26,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
